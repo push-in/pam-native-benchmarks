@@ -10,7 +10,7 @@ Versioned workloads, budgets and evidence contracts. This repository publishes t
 
 [![CI](https://img.shields.io/github/actions/workflow/status/push-in/pam-native-benchmarks/ci.yml?branch=main&label=ci)](https://github.com/push-in/pam-native-benchmarks/actions/workflows/ci.yml)
 
-[Run it](#install) · [Quick example](#quick-example) · [Reference run](#reference-run) · [Docs](#docs) · [Issues](https://github.com/push-in/pam-native-benchmarks/issues)
+[Documentation](https://pamphp.com/native/performance/) · [Run it](#install) · [Quick example](#quick-example) · [Reference run](#reference-run) · [Docs](#docs) · [Issues](https://github.com/push-in/pam-native-benchmarks/issues)
 
 </div>
 
@@ -97,7 +97,7 @@ The harness originated in [`push-in/pam-native`](https://github.com/push-in/pam-
 - [Physical-device reference run](REFERENCE.md)
 - [Benchmark contract](contract.json)
 - [Release budgets](budgets.json)
-- [PAM Native overview](https://push-in.github.io/pam-docs/native/overview/)
+- [PAM Native overview](https://pamphp.com/native/overview/)
 - [Report an issue](https://github.com/push-in/pam-native-benchmarks/issues)
 
 <a id="pam-ecosystem"></a>
@@ -114,6 +114,6 @@ PAM runs PHP natively on servers, desktops and phones. This repository is one pi
 | --- | --- | --- | --- |
 | the runtime and CLI | native desktop apps in PHP | native Android and iOS apps in PHP | every official package and plugin |
 
-<sub>Docs: [push-in.github.io/pam-docs](https://push-in.github.io/pam-docs/introduction/) · [Issues](https://github.com/push-in/pam-native-benchmarks/issues)</sub>
+<sub>Docs: [pamphp.com](https://pamphp.com/introduction/) · [Issues](https://github.com/push-in/pam-native-benchmarks/issues)</sub>
 
 <p align="center"><sub>No license file yet · Made in Brazil by Pushin</sub></p>
